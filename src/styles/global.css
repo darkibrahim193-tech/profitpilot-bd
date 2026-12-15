@@ -592,7 +592,7 @@ label.relative > input { padding-left: 42px; }
 .developer-credit strong { font-size: 16px; letter-spacing: .01em; }
 .developer-credit em { color: var(--muted); font-size: 12px; font-style: normal; }
 .developer-credit svg { flex: 0 0 auto; color: var(--accent); }
-.developer-profile { display: grid; grid-template-columns: minmax(150px, 220px) minmax(0, 1fr); gap: 24px; align-items: center; }
+.developer-profile { display: grid; grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); gap: 32px; align-items: center; }
 .developer-profile > img {
   width: 100%;
   height: auto;

@@ -271,17 +271,18 @@ export function Settings() {
             </Button>
           </Card>
 
-          <DeveloperProfile />
-
-          <section className="panel credit-panel">
-            <span>Created by</span>
-            <strong>DARK IBRAHIM</strong>
-            <p>Cyber Security Expert &amp; Bug Hunter • Cyber Security Tools Developer</p>
-            <p>Application version {APP_VERSION} • Local-first static web app</p>
-            <a href="https://t.me/Hunter_1B4H14" target="_blank" rel="noreferrer">Telegram @Hunter_1B4H14</a>
-          </section>
         </div>
       </div>
+
+      <DeveloperProfile />
+
+      <section className="panel credit-panel">
+        <span>Created by</span>
+        <strong>DARK IBRAHIM</strong>
+        <p>Cyber Security Expert &amp; Bug Hunter • Cyber Security Tools Developer</p>
+        <p>Application version {APP_VERSION} • Local-first static web app</p>
+        <a href="https://t.me/Hunter_1B4H14" target="_blank" rel="noreferrer">Telegram @Hunter_1B4H14</a>
+      </section>
 
       <ConfirmDialog
         open={Boolean(pendingRestore)}
